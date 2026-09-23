@@ -265,29 +265,59 @@ The project also considers:
 ```text
 BashaShareBD/
 │
-├── app.py
-├── bashashare.db
-│
-├── templates/
-│   ├── index.html
-│   ├── login.html
-│   ├── register.html
-│   ├── dashboard.html
-│   ├── add_listing.html
-│   ├── listings.html
-│   └── admin.html
-│
-├── tests/
-│   ├── test_home.py
-│   ├── test_login.py
-│   ├── test_register.py
-│   ├── test_listing.py
-│   ├── test_admin.py
-│   └── test_security.py
+├── instance/
+│   └── bashashare.db
 │
 ├── screenshots/
+│   └── # Test screenshots generated during Selenium testing
 │
+├── static/
+│   └── # CSS, images, and other static files
+│
+├── templates/
+│   ├── add_listing.html
+│   ├── admin.html
+│   ├── base.html
+│   ├── dashboard.html
+│   ├── index.html
+│   ├── listings.html
+│   ├── login.html
+│   └── register.html
+│
+├── tests/
+│   ├── __pycache__/
+│   ├── __init__.py
+│   ├── test_admin.py
+│   ├── test_home.py
+│   ├── test_listing.py
+│   ├── test_login.py
+│   ├── test_register.py
+│   └── test_security.py
+│
+├── app.py
+├── requirements.txt
 └── README.md
+```
+
+### Folder and File Description
+
+| Folder/File              | Description                                                                                                        |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| `app.py`                 | Main Flask application containing routes, database models, authentication, listing management, and admin functions |
+| `instance/bashashare.db` | SQLite database storing users and accommodation listings                                                           |
+| `templates/`             | HTML templates used to create the application's web pages                                                          |
+| `static/`                | Static resources such as CSS, images, and other frontend files                                                     |
+| `tests/`                 | Automated Selenium and pytest test cases                                                                           |
+| `test_admin.py`          | Tests for admin-related functionality and access control                                                           |
+| `test_home.py`           | Tests for the homepage                                                                                             |
+| `test_listing.py`        | Tests for adding, viewing, and searching listings                                                                  |
+| `test_login.py`          | Tests for valid and invalid login functionality                                                                    |
+| `test_register.py`       | Tests for user registration                                                                                        |
+| `test_security.py`       | Tests for authentication and unauthorized access                                                                   |
+| `screenshots/`           | Stores screenshots captured during automated Selenium testing                                                      |
+| `requirements.txt`       | Contains the Python dependencies required to run the project                                                       |
+| `README.md`              | Project documentation                                                                                              |
+
 ```
 
 ---
