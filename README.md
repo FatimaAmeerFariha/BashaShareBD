@@ -318,7 +318,6 @@ BashaShareBD/
 | `requirements.txt`       | Contains the Python dependencies required to run the project                                                       |
 | `README.md`              | Project documentation                                                                                              |
 
-```
 
 ---
 
