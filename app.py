@@ -4,7 +4,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 
 app = Flask(__name__)
 
-app.config["SECRET_KEY"] = "bashashare_secret_key"
+app.config["SECRET_KEY"] = os.environ["SECRET_KEY"]
 
 # Database
 app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///bashashare.db"
@@ -312,6 +312,6 @@ with app.app_context():
  
  # RUN APPLICATION   
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=False)
     
     
